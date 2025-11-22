@@ -1,0 +1,20 @@
+## Interface: 110002
+## Title: Fishpad
+## Notes: Advanced fishing addon with keybind casting, session tracking, and achievement monitoring
+## Author: YourName
+## Version: 2.0.0
+## SavedVariables: FishpadDB
+## OptionalDeps: Ace3, LibStub, TSM_API, Auctionator
+## X-Embeds: Ace3
+
+# Requires Ace3 libraries (install as separate addon or embed in Libs folder)
+
+# Core files
+Core.lua
+PriceData.lua
+FishingLogic.lua
+CycleFish.lua
+Achievements.lua
+UI.lua
+Minimap.lua
+Config.lua

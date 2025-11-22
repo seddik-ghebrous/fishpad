@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="FISHPADCAST" category="ADDONS" header="FISHPAD">
+        Fishpad_Cast()
+    </Binding>
+</Bindings>
